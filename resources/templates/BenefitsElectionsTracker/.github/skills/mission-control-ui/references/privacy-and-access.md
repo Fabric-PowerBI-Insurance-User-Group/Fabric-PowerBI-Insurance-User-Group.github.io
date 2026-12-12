@@ -1,0 +1,3 @@
+# Privacy and Access
+
+Employee benefits election data may be sensitive. Enforce authorization server-side before filters, aggregation, facet values, details, imports, and exports. Use least privilege and role-appropriate employer scoping. Never expose sensitive fields in URLs, client logs, analytics events, or public fixtures. Saved/shared views contain definitions, not cached results, and re-authorize on opening. Validate upload types and sizes; process Excel server-side; do not execute embedded macros or external links. Protect import diagnostics and raw files, and audit changes/imports when supported. Use clearly labeled synthetic data in demos.

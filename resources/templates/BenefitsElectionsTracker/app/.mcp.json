@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "fabric-mcp-server": {
+      "args": [
+        "-y",
+        "@microsoft/fabric-mcp@latest",
+        "server",
+        "start",
+        "--mode",
+        "all"
+      ],
+      "command": "npx",
+      "type": "stdio"
+    },
+    "powerbi-authoring-local": {
+      "args": [
+        "-y",
+        "@microsoft/powerbi-modeling-mcp@latest",
+        "--start"
+      ],
+      "command": "npx",
+      "tools": [
+        "*"
+      ],
+      "type": "stdio"
+    },
+    "rayfin": {
+      "args": [
+        "-y",
+        "@microsoft/rayfin-mcp",
+        "start"
+      ],
+      "command": "npx",
+      "type": "stdio"
+    }
+  }
+}

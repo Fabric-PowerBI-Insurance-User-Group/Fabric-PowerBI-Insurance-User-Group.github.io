@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mission Control Benefits Elections"
+  short_description: "Build and ingest multidimensional benefits election tracking data"
+  brand_color: "#172B4D"
